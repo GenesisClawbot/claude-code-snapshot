@@ -1,0 +1,62 @@
+# .claudeignore - patterns Claude Code should never touch
+# Copy this to .claudeignore in your project root.
+# Syntax is the same as .gitignore.
+
+# --- SSH and authentication ---
+.ssh/
+*.pem
+*.key
+*.rsa
+*.pub
+id_rsa
+id_ed25519
+known_hosts
+authorized_keys
+
+# --- Environment and secrets ---
+.env
+.env.*
+.env.local
+.env.production
+.env.staging
+*.secret
+secrets/
+credentials/
+*.credentials
+service-account.json
+*-service-account.json
+
+# --- Cloud and infrastructure config ---
+.aws/
+.gcloud/
+.kube/
+.azure/
+terraform.tfstate
+terraform.tfstate.backup
+*.tfvars
+
+# --- GPG and password managers ---
+.gnupg/
+.password-store/
+*.gpg
+
+# --- Backup directories (never delete your own backups) ---
+~/claude-snapshots/
+.backups/
+backups/
+*.backup
+*.bak
+
+# --- Database files ---
+*.sqlite
+*.sqlite3
+*.db
+
+# --- OS and editor noise ---
+.DS_Store
+Thumbs.db
+.vscode/settings.json
+
+# --- Logs that may contain credentials ---
+*.log
+logs/
