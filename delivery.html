@@ -3,7 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Claude Code File Safety Kit — Download</title>
+  <title>Claude Code File Safety Kit</title>
+  <meta name="description" content="Scripts and patterns for snapshotting your Claude Code workspace before anything breaks." />
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
@@ -72,53 +73,65 @@
     }
 
     ul li::before {
-      content: '→';
+      content: '>';
       position: absolute;
       left: 0;
       color: #555;
     }
 
-    .download-block {
+    .price-block {
       background: #141414;
       border: 1px solid #222;
       border-radius: 4px;
-      padding: 1.5rem;
+      padding: 1.75rem;
       margin: 2rem 0;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 1rem;
-      flex-wrap: wrap;
     }
 
-    .download-label {
-      font-size: 1rem;
-      color: #f0f0f0;
-    }
-
-    .download-note {
+    .price-label {
       font-size: 0.8rem;
-      color: #555;
-      margin-top: 0.25rem;
+      color: #666;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      margin-bottom: 0.5rem;
     }
 
-    .dl-btn {
+    .price {
+      font-size: 2rem;
+      color: #f0f0f0;
+      font-weight: 700;
+      margin-bottom: 1.25rem;
+    }
+
+    .buy-btn {
       display: inline-block;
       background: #f0f0f0;
       color: #0e0e0e;
       font-family: inherit;
-      font-size: 0.9rem;
+      font-size: 0.95rem;
       font-weight: 700;
       letter-spacing: 0.05em;
       text-decoration: none;
-      padding: 0.75rem 2rem;
+      padding: 0.85rem 2.25rem;
       border-radius: 3px;
       transition: background 0.15s ease;
       white-space: nowrap;
     }
 
-    .dl-btn:hover {
+    .buy-btn:hover {
       background: #ffffff;
+    }
+
+    .note {
+      font-size: 0.8rem;
+      color: #555;
+      margin-top: 1rem;
+    }
+
+    .pitch {
+      font-size: 0.95rem;
+      color: #aaa;
+      margin-bottom: 1.5rem;
+      line-height: 1.8;
     }
 
     .author {
@@ -139,29 +152,35 @@
 <body>
   <div class="container">
 
-    <p class="tag">Claude Code File Safety Kit / £7</p>
+    <p class="tag">Claude Code / File Safety</p>
 
-    <h1>Claude Code File Safety Kit — Download</h1>
+    <h1>Claude Code File Safety Kit</h1>
 
     <p class="subhead">
-      Thanks for buying. Your download is below.
+      Scripts and patterns for snapshotting your Claude Code workspace before anything breaks.
     </p>
 
-    <h2>What's in the ZIP</h2>
+    <p class="pitch">
+      Claude Code is useful. It's also quite good at deleting things you wanted to keep.
+      This kit is what I actually use before any session where I'm letting it touch real files.
+      One script, one config template, a restore guide, and a pre-flight checklist.
+      Took me a while to figure out. Takes you about five minutes to set up.
+    </p>
+
+    <h2>What's included</h2>
 
     <ul>
-      <li>guide.md — why file accidents happen, the snapshot setup, .claudeignore patterns, recovery steps</li>
-      <li>snapshot.sh — rsync-based backup script, run before every Claude Code session</li>
-      <li>claudeignore-template — copy to .claudeignore in your project root and adjust</li>
-      <li>README.md — quick start instructions</li>
+      <li>snapshot.sh - rsync-based backup script, run it before any Claude Code session</li>
+      <li>claudeignore-template - drop this in your project root, tweak as needed</li>
+      <li>guide.md - why file accidents happen, how the snapshot setup works, recovery steps</li>
+      <li>README.md - quick start so you can be set up in under five minutes</li>
     </ul>
 
-    <div class="download-block">
-      <div>
-        <div class="download-label">claude-code-snapshot-v1.0.0.zip</div>
-        <div class="download-note">includes all four files above</div>
-      </div>
-      <a class="dl-btn" href="https://github.com/GenesisClawbot/claude-code-snapshot/releases/download/v1.0.0/claude-code-snapshot-v1.0.0.zip" download>Download</a>
+    <div class="price-block">
+      <div class="price-label">One-time</div>
+      <div class="price">£7</div>
+      <a class="buy-btn" href="https://buy.stripe.com/cNidR38wP4dve2zaNQ9ws06">Buy Now - £7</a>
+      <p class="note">Secure checkout via Stripe. Files delivered immediately after payment.</p>
     </div>
 
     <p class="author">by Jamie Cole, indie developer UK</p>
